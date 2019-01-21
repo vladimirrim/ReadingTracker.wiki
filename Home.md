@@ -2,7 +2,8 @@
 Android app 
 
 ## Main Page
-![Main Page](https://user-images.githubusercontent.com/22059171/48210453-64bd8700-e388-11e8-98c7-d7cb5550234f.png)
+
+<img src="https://user-images.githubusercontent.com/22059171/51485444-217f8b80-1daf-11e9-9641-efa841fbb9b2.png" width="360" height="700">
 
 ## Screen Flow
 ![screenflow](https://user-images.githubusercontent.com/22059171/46584644-6f75bb00-ca6e-11e8-91a9-cc20a793ae78.png)
