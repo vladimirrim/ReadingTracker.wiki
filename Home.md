@@ -1,10 +1,6 @@
 ## Welcome to the Reading Tracker wiki!
-Android app 
 
-## APK
-```
-https://www.dropbox.com/s/gfazkmo3shwq5im/ReadingTracker.apk?dl=0
-```
+>[APK](https://www.dropbox.com/s/gfazkmo3shwq5im/ReadingTracker.apk?dl=0)
 
 ## Main Page
 
